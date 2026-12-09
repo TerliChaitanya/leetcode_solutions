@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2325-decode-the-message](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2325-decode-the-message) |
+| [2785-sort-vowels-in-a-string](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [3110-score-of-a-string](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/3110-score-of-a-string) |
 ## Array
 |  |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1833-maximum-ice-cream-bars](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2785-sort-vowels-in-a-string](https://github.com/TerliChaitanya/leetcode_solutions/tree/master/2785-sort-vowels-in-a-string) |
 ## Counting
 |  |
 | ------- |
