@@ -11,8 +11,8 @@ class Solution {
             suf[n-i-1]=suf[n-i]*nums[n-i];
         }
         for(int i=0;i<nums.length;i++){
-            nums[i]=res[i]*suf[i];
+            res[i]=res[i]*suf[i];
         }
-        return nums;
+        return res;
     }
 }
